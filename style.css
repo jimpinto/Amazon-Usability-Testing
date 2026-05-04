@@ -1,0 +1,190 @@
+/* General Page Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #232f3e, #111827);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #e5e7eb;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #111827;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 20px;
+    transition: 0.3s;
+    display: inline-block;
+    font-size: 14px;
+}
+
+nav a:hover {
+    background-color: #ff9900;
+    color: black;
+}
+
+nav a.active {
+    background-color: #ff9900;
+    color: black;
+    font-weight: bold;
+}
+
+/* Main Content */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px;
+}
+
+/* Sections */
+
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.08);
+    border: 1px solid #e5e7eb;
+}
+
+section h2 {
+    color: #232f3e;
+    margin-top: 0;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* Cards */
+
+.card {
+    border-left: 6px solid #ff9900;
+}
+
+/* Grid Layout */
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+}
+
+/* Paragraphs */
+
+p {
+    margin-bottom: 15px;
+}
+
+/* Lists */
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background-color: #232f3e;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+/* Persona Images */
+
+.persona-img {
+    width: 180px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    display: block;
+    border: 3px solid #ff9900;
+}
+
+/* General Images */
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+/* Videos */
+
+video,
+iframe {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+/* Timestamp Styling */
+
+.timestamp {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    background-color: #232f3e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
